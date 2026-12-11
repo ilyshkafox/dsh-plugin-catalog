@@ -1,0 +1,121 @@
+{
+  "format": 1,
+  "title": {
+    "en": "ilyshkafox DSH plugins",
+    "ru": "Плагины DSH от ilyshkafox"
+  },
+  "description": {
+    "en": "Personal catalog of public DeepSeek Harness plugins by ilyshkafox: Yandex AI Studio sign-in and limits, an A2A agent client, and a PlusVibeAPI balance indicator.",
+    "ru": "Личный каталог публичных плагинов DeepSeek Harness от ilyshkafox: вход и лимиты Yandex AI Studio, клиент удалённых агентов A2A и индикатор баланса PlusVibeAPI."
+  },
+  "metadata": {
+    "categories": {
+      "usage": {
+        "title": {
+          "en": "Usage & Billing",
+          "ru": "Учёт и расходы"
+        }
+      },
+      "remote": {
+        "title": {
+          "en": "Remote & Mobile",
+          "ru": "Удалённые агенты и связь"
+        }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-yandex-ai-studio",
+      "title": "Yandex AI Studio",
+      "description": {
+        "en": "Yandex account and AI Studio subscription limits in the DSH sidebar: sign-in through Yandex in your running browser, quota bars with reset times, folder picker, and an automatic model route for AI Studio models.",
+        "ru": "Учётная запись Яндекса и остаток лимитов подписки AI Studio в боковой панели DSH: вход через Яндекс в уже открытом браузере, полосы остатков со временем сброса, выбор папки и автоматический маршрут моделей AI Studio."
+      },
+      "homepage": "https://www.npmjs.com/package/dsh-yandex-ai-studio",
+      "repository": {
+        "url": "https://github.com/ilyshkafox/dsh-yandex-ai-studio"
+      },
+      "metadata": {
+        "category": "usage",
+        "keywords": ["yandex", "ai-studio", "limits", "oauth"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796828617,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-a2a-client",
+      "title": "A2A client",
+      "description": {
+        "en": "Agent2Agent (A2A) 1.0 client for DeepSeek Harness: connect remote agents by their Agent Card, hand them questions from chat, and manage them in an A2A panel. No dependencies.",
+        "ru": "Клиент Agent2Agent (A2A) 1.0 для DeepSeek Harness: подключайте удалённых агентов по Agent Card, задавайте им вопросы из чата и управляйте ими в панели A2A. Без зависимостей."
+      },
+      "homepage": "https://www.npmjs.com/package/dsh-a2a-client",
+      "repository": {
+        "url": "https://github.com/ilyshkafox/dsh-a2a-client"
+      },
+      "metadata": {
+        "category": "remote",
+        "keywords": ["a2a", "agent2agent", "agent-card", "remote"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.7.2",
+          "publishTimestamp": 1795476572,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plusvibe-balance",
+      "title": "PlusVibeAPI balance",
+      "description": {
+        "en": "PlusVibeAPI balance, today's and this month's spend, this chat's estimated cost, and a per-day spend chart beside the DeepSeek Harness composer.",
+        "ru": "Остаток баланса PlusVibeAPI, траты за сегодня и за месяц, оценка стоимости этого чата и график трат по дням рядом с полем ввода DeepSeek Harness."
+      },
+      "homepage": "https://www.npmjs.com/package/dsh-plusvibe-balance",
+      "repository": {
+        "url": "https://github.com/ilyshkafox/dsh-plusvibe-balance"
+      },
+      "metadata": {
+        "category": "usage",
+        "keywords": ["plusvibeapi", "balance", "usage", "cost"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.1",
+          "publishTimestamp": 1795471537,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}
