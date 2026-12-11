@@ -1,0 +1,42 @@
+name: build-index
+
+# Every push to master that touches the catalog sources rebuilds index.json
+# from catalog.json + plugins/*.json and commits it back, so the single
+# document DSH reads always matches the per-plugin files.
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'catalog.json'
+      - 'plugins/**'
+      - 'scripts/**'
+      - '.github/workflows/build-index.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Rebuild index.json
+        run: node scripts/build-index.mjs
+
+      - name: Commit index.json when it changed
+        run: |
+          if [ -n "$(git status --porcelain -- index.json)" ]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add index.json
+            git commit -m 'Rebuild index.json from catalog.json and plugins/'
+            git push
+          else
+            echo 'index.json unchanged'
+          fi
