@@ -26,9 +26,7 @@
       "version": "0.3.1",
       "publishTimestamp": 1795471537,
       "source": {
-        "type": "git",
-        "url": "https://github.com/ilyshkafox/dsh-plusvibe-balance",
-        "commit": "9fb8f0724292edbd7d9732d14b00def323e5877f"
+        "type": "npm"
       },
       "engines": {
         "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
