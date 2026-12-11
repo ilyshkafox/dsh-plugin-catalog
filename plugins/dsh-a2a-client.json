@@ -26,7 +26,9 @@
       "version": "1.7.2",
       "publishTimestamp": 1795476572,
       "source": {
-        "type": "npm"
+        "type": "git",
+        "url": "https://github.com/ilyshkafox/dsh-a2a-client",
+        "commit": "da681c321c47b6dfb135facb8c5e8c49b3d807d2"
       },
       "engines": {
         "dsh": ">=0.2.2-rc.5"
