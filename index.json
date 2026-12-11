@@ -2,24 +2,48 @@
   "format": 1,
   "title": {
     "en": "ilyshkafox DSH plugins",
-    "ru": "Плагины DSH от ilyshkafox"
+    "ru": "Плагины DSH от ilyshkafox",
+    "de": "DSH-Plugins von ilyshkafox",
+    "es": "Plugins DSH de ilyshkafox",
+    "fr": "Plugins DSH de ilyshkafox",
+    "ja": "ilyshkafox の DSH プラグイン",
+    "pt": "Plugins DSH de ilyshkafox",
+    "zh": "ilyshkafox 的 DSH 插件"
   },
   "description": {
     "en": "Personal catalog of public DeepSeek Harness plugins by ilyshkafox: Yandex AI Studio sign-in and limits, an A2A agent client, and a PlusVibeAPI balance indicator.",
-    "ru": "Личный каталог публичных плагинов DeepSeek Harness от ilyshkafox: вход и лимиты Yandex AI Studio, клиент удалённых агентов A2A и индикатор баланса PlusVibeAPI."
+    "ru": "Личный каталог публичных плагинов DeepSeek Harness от ilyshkafox: вход и лимиты Yandex AI Studio, клиент удалённых агентов A2A и индикатор баланса PlusVibeAPI.",
+    "de": "Persönlicher Katalog öffentlicher DeepSeek-Harness-Plugins von ilyshkafox: Yandex-AI-Studio-Anmeldung und Limits, ein A2A-Agent-Client und ein PlusVibeAPI-Guthaben-Indikator.",
+    "es": "Catálogo personal de plugins públicos de DeepSeek Harness de ilyshkafox: inicio de sesión y límites de Yandex AI Studio, un cliente de agentes A2A y un indicador de saldo de PlusVibeAPI.",
+    "fr": "Catalogue personnel de plugins DeepSeek Harness publics de ilyshkafox : connexion et limites Yandex AI Studio, un client d'agents A2A et un indicateur de solde PlusVibeAPI.",
+    "ja": "ilyshkafox による公開 DeepSeek Harness プラグインの個人カタログ：Yandex AI Studio のログインと残量、A2A エージェントクライアント、PlusVibeAPI 残高インジケータ。",
+    "pt": "Catálogo pessoal de plugins públicos do DeepSeek Harness de ilyshkafox: login e limites do Yandex AI Studio, um cliente de agentes A2A e um indicador de saldo do PlusVibeAPI.",
+    "zh": "ilyshkafox 的公共 DeepSeek Harness 插件个人目录：Yandex AI Studio 登录与限额、A2A 代理客户端以及 PlusVibeAPI 余额指示器。"
   },
   "metadata": {
     "categories": {
       "usage": {
         "title": {
           "en": "Usage & Billing",
-          "ru": "Учёт и расходы"
+          "ru": "Учёт и расходы",
+          "de": "Nutzung & Abrechnung",
+          "es": "Uso y facturación",
+          "fr": "Usage et facturation",
+          "ja": "使用量と課金",
+          "pt": "Uso e cobrança",
+          "zh": "用量与计费"
         }
       },
       "remote": {
         "title": {
           "en": "Remote & Mobile",
-          "ru": "Удалённые агенты и связь"
+          "ru": "Удалённые агенты и связь",
+          "de": "Remote & Mobil",
+          "es": "Remoto y móvil",
+          "fr": "Distant et mobile",
+          "ja": "リモートとモバイル",
+          "pt": "Remoto e móvel",
+          "zh": "远程与移动端"
         }
       }
     },
@@ -28,41 +52,17 @@
   },
   "plugins": [
     {
-      "name": "dsh-yandex-ai-studio",
-      "title": "Yandex AI Studio",
-      "description": {
-        "en": "Yandex account and AI Studio subscription limits in the DSH sidebar: sign-in through Yandex in your running browser, quota bars with reset times, folder picker, and an automatic model route for AI Studio models.",
-        "ru": "Учётная запись Яндекса и остаток лимитов подписки AI Studio в боковой панели DSH: вход через Яндекс в уже открытом браузере, полосы остатков со временем сброса, выбор папки и автоматический маршрут моделей AI Studio."
-      },
-      "homepage": "https://www.npmjs.com/package/dsh-yandex-ai-studio",
-      "repository": {
-        "url": "https://github.com/ilyshkafox/dsh-yandex-ai-studio"
-      },
-      "metadata": {
-        "category": "usage",
-        "keywords": ["yandex", "ai-studio", "limits", "oauth"],
-        "labels": [],
-        "sortKeys": {}
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "publishTimestamp": 1796828617,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": "^0.2.2-rc.5"
-          }
-        }
-      ]
-    },
-    {
       "name": "dsh-a2a-client",
       "title": "A2A client",
       "description": {
         "en": "Agent2Agent (A2A) 1.0 client for DeepSeek Harness: connect remote agents by their Agent Card, hand them questions from chat, and manage them in an A2A panel. No dependencies.",
-        "ru": "Клиент Agent2Agent (A2A) 1.0 для DeepSeek Harness: подключайте удалённых агентов по Agent Card, задавайте им вопросы из чата и управляйте ими в панели A2A. Без зависимостей."
+        "ru": "Клиент Agent2Agent (A2A) 1.0 для DeepSeek Harness: подключайте удалённых агентов по Agent Card, задавайте им вопросы из чата и управляйте ими в панели A2A. Без зависимостей.",
+        "de": "Agent2Agent (A2A) 1.0-Client für DeepSeek Harness: verbinden Sie Remote-Agenten über ihre Agent Card, stellen Sie Fragen aus dem Chat und verwalten Sie sie im A2A-Panel. Ohne Abhängigkeiten.",
+        "es": "Cliente Agent2Agent (A2A) 1.0 para DeepSeek Harness: conecta agentes remotos mediante su Agent Card, envíales preguntas desde el chat y gestiona en un panel A2A. Sin dependencias.",
+        "fr": "Client Agent2Agent (A2A) 1.0 pour DeepSeek Harness : connectez des agents distants via leur Agent Card, posez-leur des questions depuis le chat et gérez-les dans un panel A2A. Sans dépendances.",
+        "ja": "DeepSeek Harness 用 Agent2Agent (A2A) 1.0 クライアント：Agent Card でリモートエージェントを接続し、チャットから質問し、A2A パネルで管理。依存関係なし。",
+        "pt": "Cliente Agent2Agent (A2A) 1.0 para DeepSeek Harness: conecte agentes remotos pelo Agent Card, envie perguntas do chat e gerencie-os em um painel A2A. Sem dependências.",
+        "zh": "DeepSeek Harness 的 Agent2Agent (A2A) 1.0 客户端：通过 Agent Card 连接远程代理，从聊天中提问，并在 A2A 面板中管理。无依赖。"
       },
       "homepage": "https://www.npmjs.com/package/dsh-a2a-client",
       "repository": {
@@ -70,7 +70,12 @@
       },
       "metadata": {
         "category": "remote",
-        "keywords": ["a2a", "agent2agent", "agent-card", "remote"],
+        "keywords": [
+          "a2a",
+          "agent2agent",
+          "agent-card",
+          "remote"
+        ],
         "labels": [],
         "sortKeys": {}
       },
@@ -92,7 +97,13 @@
       "title": "PlusVibeAPI balance",
       "description": {
         "en": "PlusVibeAPI balance, today's and this month's spend, this chat's estimated cost, and a per-day spend chart beside the DeepSeek Harness composer.",
-        "ru": "Остаток баланса PlusVibeAPI, траты за сегодня и за месяц, оценка стоимости этого чата и график трат по дням рядом с полем ввода DeepSeek Harness."
+        "ru": "Остаток баланса PlusVibeAPI, траты за сегодня и за месяц, оценка стоимости этого чата и график трат по дням рядом с полем ввода DeepSeek Harness.",
+        "de": "PlusVibeAPI-Guthaben, Ausgaben für heute und diesen Monat, geschätzte Kosten dieses Chats und ein Tagesausgaben-Diagramm neben dem DeepSeek-Harness-Eingabefeld.",
+        "es": "Saldo de PlusVibeAPI, gastos de hoy y de este mes, costo estimado de este chat y un gráfico de gastos por día junto al campo de entrada de DeepSeek Harness.",
+        "fr": "Solde PlusVibeAPI, dépenses du jour et du mois, coût estimé de ce chat et graphique des dépenses par jour à côté du champ de saisie de DeepSeek Harness.",
+        "ja": "PlusVibeAPI の残高、今日および今月の支出、このチャットの見積もりコスト、DeepSeek Harness の入力欄の脇に日別支出チャート。",
+        "pt": "Saldo do PlusVibeAPI, gastos de hoje e do mês, custo estimado deste chat e um gráfico de gastos por dia ao lado do campo de entrada do DeepSeek Harness.",
+        "zh": "PlusVibeAPI 余额、今日与本月花费、本聊天的预估费用，以及 DeepSeek Harness 输入框旁的按日花费图表。"
       },
       "homepage": "https://www.npmjs.com/package/dsh-plusvibe-balance",
       "repository": {
@@ -100,7 +111,12 @@
       },
       "metadata": {
         "category": "usage",
-        "keywords": ["plusvibeapi", "balance", "usage", "cost"],
+        "keywords": [
+          "plusvibeapi",
+          "balance",
+          "usage",
+          "cost"
+        ],
         "labels": [],
         "sortKeys": {}
       },
@@ -113,6 +129,47 @@
           },
           "engines": {
             "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-yandex-ai-studio",
+      "title": "Yandex AI Studio",
+      "description": {
+        "en": "Yandex account and AI Studio subscription limits in the DSH sidebar: sign-in through Yandex in your running browser, quota bars with reset times, folder picker, and an automatic model route for AI Studio models.",
+        "ru": "Учётная запись Яндекса и остаток лимитов подписки AI Studio в боковой панели DSH: вход через Яндекс в уже открытом браузере, полосы остатков со временем сброса, выбор папки и автоматический маршрут моделей AI Studio.",
+        "de": "Yandex-Konto und AI-Studio-Abonnementslimits in der DSH-Seitenleiste: Anmeldung über Yandex im bereits geöffneten Browser, Restkontingente mit Zurücksetzungszeiten, Ordnerauswahl und automatische Modellroute für AI-Studio-Modelle.",
+        "es": "Cuenta de Yandex y límites de la suscripción AI Studio en la barra lateral de DSH: inicio de sesión con Yandex en el navegador ya abierto, barras de saldo con hora de reinicio, selector de carpeta y ruta automática de modelos AI Studio.",
+        "fr": "Compte Yandex et limites d'abonnement AI Studio dans la barre latérale DSH : connexion via Yandex dans le navigateur déjà ouvert, barres de quota avec heure de réinitialisation, sélecteur de dossier et route automatique des modèles AI Studio.",
+        "ja": "DSH サイドバーに Yandex アカウントと AI Studio サブスクリプションの残量を表示：既に開いているブラウザでの Yandex ログイン、リセット時刻付きのクォータバー、フォルダ選択、AI Studio モデルの自動モデルルート。",
+        "pt": "Conta Yandex e limites da assinatura AI Studio na barra lateral do DSH: login via Yandex no navegador já aberto, barras de cota com horário de redefinição, seletor de pasta e rota automática de modelos AI Studio.",
+        "zh": "在 DSH 侧边栏显示 Yandex 账户与 AI Studio 订阅限额：在已打开的浏览器中通过 Yandex 登录、带重置时间的配额条、文件夹选择以及 AI Studio 模型的自动模型路由。"
+      },
+      "homepage": "https://www.npmjs.com/package/dsh-yandex-ai-studio",
+      "repository": {
+        "url": "https://github.com/ilyshkafox/dsh-yandex-ai-studio"
+      },
+      "metadata": {
+        "category": "usage",
+        "keywords": [
+          "yandex",
+          "ai-studio",
+          "limits",
+          "oauth"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796828617,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.5"
           }
         }
       ]
