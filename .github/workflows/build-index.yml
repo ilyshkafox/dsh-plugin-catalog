@@ -26,6 +26,9 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Validate plugin files
+        run: node scripts/validate-plugins.mjs
+
       - name: Rebuild index.json
         run: node scripts/build-index.mjs
 

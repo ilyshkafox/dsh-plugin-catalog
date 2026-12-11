@@ -1,0 +1,30 @@
+name: validate
+
+# Every merge request against the catalog carries its plugins: this workflow
+# validates the minimal parameter set of plugins/*.json (names, versions,
+# publish timestamps, install sources, declared categories) so an invalid file
+# never lands in master.
+
+on:
+  pull_request:
+    paths:
+      - 'plugins/**'
+      - 'catalog.json'
+      - 'scripts/validate-plugins.mjs'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Validate plugin files
+        run: node scripts/validate-plugins.mjs
