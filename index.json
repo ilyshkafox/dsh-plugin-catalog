@@ -163,12 +163,12 @@
       },
       "versions": [
         {
-          "version": "1.2.2",
-          "publishTimestamp": 1798108980,
+          "version": "1.2.3",
+          "publishTimestamp": 1798117289,
           "source": {
             "type": "git",
             "url": "https://github.com/ilyshkafox/dsh-yandex-ai-studio",
-            "commit": "0b080ae2eaac3a3ab918100452fb5ef6a9405710"
+            "commit": "1d9ac9b7f4238d5eac7a0a2d94fb179eb949c7a1"
           },
           "engines": {
             "dsh": "^0.2.2-rc.5 || ^0.3.0-rc.1"
